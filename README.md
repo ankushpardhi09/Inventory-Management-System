@@ -67,3 +67,4 @@ npm run build
 - The app stores data in `data/inventory.db` inside the project directory.
 - All create, update, and delete operations go through the API routes under `/api`.
 - The dashboard refreshes data from the server and includes a CSV export endpoint at `/api/export`.
+"# Inventory-Management-System" 
